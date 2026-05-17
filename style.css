@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    padding: 36px;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 28px;
+    font-size: 28px;
+    border-bottom: 3px solid #667eea;
+    padding-bottom: 16px;
+}
+
+/* Form */
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+form input[type="text"] {
+    flex: 1;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+form input[type="text"]:focus {
+    border-color: #667eea;
+}
+
+form input[type="submit"],
+form button {
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+form input[type="submit"]:hover,
+form button:hover {
+    opacity: 0.85;
+}
+
+/* Liste */
+ul {
+    list-style: none;
+}
+
+ul li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    background: #f8f9ff;
+    border-left: 5px solid #667eea;
+    font-size: 14px;
+    color: #444;
+    transition: transform 0.1s;
+}
+
+ul li:hover {
+    transform: translateX(4px);
+    background: #eef0ff;
+}
+
+.butonlar {
+    display: flex;
+    gap: 8px;
+}
+
+.butonlar a {
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: opacity 0.2s;
+}
+
+.butonlar a:hover {
+    opacity: 0.8;
+}
+
+.sil {
+    background: #ff4d4d;
+    color: white;
+}
+
+.guncelle {
+    background: #f0a500;
+    color: white;
+}
+
+
+
